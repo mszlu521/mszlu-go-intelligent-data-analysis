@@ -1,0 +1,11 @@
+knowdata
+knowdata.exe
+knowdata-data/
+knowdata-backup/
+knowdata-restored/
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+.study.json
+.env
